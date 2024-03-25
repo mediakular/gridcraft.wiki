@@ -1,13 +1,9 @@
-# Roadmap 
-
-## Ideas for future development
-
-### Themes
+## Themes
 - implement basic theme with css and make it default
 - extract themes in separate npm packages
 - further themes (one with cards for rows)
 
-### Features
+## Features
 - master-detail view and editing
 - infinite scrolling
 - skeleton for loading 
@@ -16,7 +12,7 @@
 - support for server-side paging, filtering & sorting
 - improved filtering, supporting AND/OR operators by combined filters
 
-### Columns
+## Columns
 - column resize
 - column drag-drop
 
